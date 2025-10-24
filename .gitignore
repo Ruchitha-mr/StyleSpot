@@ -1,0 +1,10 @@
+# Android Emulator and SDK
+.emu/
+.androidsdkroot/
+.npm/
+.cache/
+
+# Only track the studio project
+/*
+!studio/
+!.gitignore
