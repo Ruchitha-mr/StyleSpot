@@ -1,0 +1,160 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Fashion models posing in a stylish urban setting",
+      "imageUrl": "https://images.unsplash.com/photo-1676576625429-e00537557449?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFzaGlvbiUyMG1vZGVsc3xlbnwwfHx8fDE3NjExMTM0MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion models"
+    },
+    {
+      "id": "cta-banner-1",
+      "description": "Close-up of a person using a smartphone to shop for clothes online",
+      "imageUrl": "https://images.unsplash.com/photo-1665686310429-ee43624978fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvbmxpbmUlMjBzaG9wcGluZ3xlbnwwfHx8fDE3NjExMjQ2NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online shopping"
+    },
+    {
+      "id": "product-1-a",
+      "description": "Front view of a classic white t-shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1630435664010-20cbd1d7bb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3aGl0ZSUyMHQtc2hpcnR8ZW58MHx8fHwxNzYxMTQ0ODcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white t-shirt"
+    },
+    {
+      "id": "product-1-b",
+      "description": "Back view of a classic white t-shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1576417677416-6ca3adfb5435?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aGl0ZSUyMHQtc2hpcnR8ZW58MHx8fHwxNzYxMTQ0ODcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white t-shirt"
+    },
+    {
+      "id": "product-2-a",
+      "description": "Dark wash denim jeans on a white background",
+      "imageUrl": "https://images.unsplash.com/photo-1714143136372-ddaf8b606da7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZW5pbSUyMGplYW5zfGVufDB8fHx8MTc2MTE0NTU0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "denim jeans"
+    },
+    {
+      "id": "product-2-b",
+      "description": "Close up of the fabric of dark wash denim jeans",
+      "imageUrl": "https://images.unsplash.com/photo-1560243563-062bfc001d68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZW5pbSUyMGplYW5zfGVufDB8fHx8MTc2MTE0NTU0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "denim jeans"
+    },
+    {
+      "id": "product-3-a",
+      "description": "A stylish black leather jacket",
+      "imageUrl": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsZWF0aGVyJTIwamFja2V0fGVufDB8fHx8MTc2MTE1MzM1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather jacket"
+    },
+    {
+      "id": "product-3-b",
+      "description": "Zipper detail of a black leather jacket",
+      "imageUrl": "https://images.unsplash.com/photo-1578198576866-7e0ba6078128?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsZWF0aGVyJTIwamFja2V0fGVufDB8fHx8MTc2MTE1MzM1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather jacket"
+    },
+    {
+      "id": "product-4-a",
+      "description": "A blue floral print summer dress",
+      "imageUrl": "https://images.unsplash.com/photo-1532675432006-329c6fed7045?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdW1tZXIlMjBkcmVzc3xlbnwwfHx8fDE3NjEyMDUyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer dress"
+    },
+    {
+      "id": "product-4-b",
+      "description": "Pattern close-up of a blue floral print summer dress",
+      "imageUrl": "https://images.unsplash.com/photo-1577083165633-14ebcdb0f658?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbG9yYWwlMjBwYXR0ZXJufGVufDB8fHx8MTc2MTE0MDE5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floral pattern"
+    },
+    {
+      "id": "product-5-a",
+      "description": "A pair of white sneakers",
+      "imageUrl": "https://images.unsplash.com/photo-1608229751021-ed4bd8677753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aGl0ZSUyMHNuZWFrZXJzfGVufDB8fHx8MTc2MTE5OTI2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white sneakers"
+    },
+    {
+      "id": "product-5-b",
+      "description": "Side view of a white sneaker",
+      "imageUrl": "https://images.unsplash.com/photo-1596744271582-1d87e9aae223?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aGl0ZSUyMHNuZWFrZXJ8ZW58MHx8fHwxNzYxMjI0ODc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white sneaker"
+    },
+    {
+      "id": "product-6-a",
+      "description": "A cozy gray hoodie",
+      "imageUrl": "https://images.unsplash.com/photo-1509300936132-65ad921bad41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxncmF5JTIwaG9vZGllfGVufDB8fHx8MTc2MTEyODE4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gray hoodie"
+    },
+    {
+      "id": "product-6-b",
+      "description": "Fabric texture of a gray hoodie",
+      "imageUrl": "https://images.unsplash.com/photo-1594734415578-00fc9540929b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYWJyaWMlMjB0ZXh0dXJlfGVufDB8fHx8MTc2MTE3OTkzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fabric texture"
+    },
+    {
+      "id": "product-7-a",
+      "description": "Black tailored trousers for women",
+      "imageUrl": "https://images.unsplash.com/photo-1666792494266-16d83aaf1105?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMHRyb3VzZXJzfGVufDB8fHx8MTc2MTExNjMxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black trousers"
+    },
+    {
+      "id": "product-7-b",
+      "description": "Waist detail of black tailored trousers",
+      "imageUrl": "https://images.unsplash.com/photo-1604136172276-0f0a615e7fae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibGFjayUyMHRyb3VzZXJzfGVufDB8fHx8MTc2MTExNjMxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black trousers"
+    },
+    {
+      "id": "product-8-a",
+      "description": "A striped long-sleeve shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1591224615614-e300d72e37c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJpcGVkJTIwc2hpcnR8ZW58MHx8fHwxNzYxMjE3NjQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "striped shirt"
+    },
+    {
+      "id": "product-8-b",
+      "description": "Cuff detail of a striped long-sleeve shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1706883085307-40b73255769f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdHJpcGVkJTIwc2hpcnR8ZW58MHx8fHwxNzYxMjE3NjQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "striped shirt"
+    },
+    {
+      "id": "product-9-a",
+      "description": "A beige trench coat",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1573483664601-09666c7e59aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0cmVuY2glMjBjb2F0fGVufDB8fHx8MTc2MTIwMTAyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trench coat"
+    },
+    {
+      "id": "product-9-b",
+      "description": "Belt detail of a beige trench coat",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1573483664601-09666c7e59aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0cmVuY2glMjBjb2F0fGVufDB8fHx8MTc2MTIwMTAyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trench coat"
+    },
+    {
+      "id": "product-10-a",
+      "description": "A wool scarf in a plaid pattern",
+      "imageUrl": "https://images.unsplash.com/photo-1760821668423-eb334928acb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwbGFpZCUyMHNjYXJmfGVufDB8fHx8MTc2MTIyNDg3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plaid scarf"
+    },
+    {
+      "id": "product-10-b",
+      "description": "Fringe detail of a wool plaid scarf",
+      "imageUrl": "https://images.unsplash.com/photo-1615218558024-2eb9d02dc292?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGFpZCUyMHNjYXJmfGVufDB8fHx8MTc2MTIyNDg3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plaid scarf"
+    },
+    {
+      "id": "product-11-a",
+      "description": "A pair of classic aviator sunglasses",
+      "imageUrl": "https://images.unsplash.com/photo-1726602911327-ceda48b7b6b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhdmlhdG9yJTIwc3VuZ2xhc3Nlc3xlbnwwfHx8fDE3NjExMTQ3MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aviator sunglasses"
+    },
+    {
+      "id": "product-11-b",
+      "description": "Lens detail of aviator sunglasses",
+      "imageUrl": "https://images.unsplash.com/photo-1531380096452-2c5fa9bb9589?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdW5nbGFzc2VzJTIwbGVuc3xlbnwwfHx8fDE3NjEyMjQ4NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses lens"
+    },
+    {
+      "id": "product-12-a",
+      "description": "A brown leather belt with a silver buckle",
+      "imageUrl": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsZWF0aGVyJTIwYmVsdHxlbnwwfHx8fDE3NjExMTY1MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather belt"
+    },
+    {
+      "id": "product-12-b",
+      "description": "Buckle detail of a brown leather belt",
+      "imageUrl": "https://images.unsplash.com/photo-1667284152823-0b07a791fb79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWx0JTIwYnVja2xlfGVufDB8fHx8MTc2MTExOTk0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "belt buckle"
+    }
+  ]
+}
